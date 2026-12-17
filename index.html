@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quenchy Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #0E4A45;
+            font-size: 28px;
+            margin-bottom: 8px;
+            padding-right: 150px;
+        }
+        .date {
+            color: #999;
+            font-size: 14px;
+            margin-bottom: 32px;
+        }
+        h2 {
+            color: #0E4A45;
+            font-size: 20px;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #CDEAE7;
+        }
+        h3 {
+            color: #18A39B;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            margin-bottom: 12px;
+            color: #555;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a { color: #18A39B; }
+        .highlight {
+            background: #F0FAF8;
+            padding: 16px;
+            border-radius: 8px;
+            border-left: 4px solid #18A39B;
+            margin: 16px 0;
+        }
+        .highlight h3 { margin-top: 0; }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #CDEAE7;
+            text-align: center;
+            color: #999;
+            font-size: 14px;
+        }
+        .lang-switch {
+            position: absolute;
+            top: 46px;
+            right: 24px;
+            z-index: 5;
+        }
+        .lang-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: none;
+            border: none;
+            font-size: 15px;
+            color: #333;
+            cursor: pointer;
+            padding: 6px 10px;
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        .lang-btn:hover { background: #f5f5f5; }
+        .lang-btn svg { display: block; }
+        .lang-menu {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            margin-top: 4px;
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+            min-width: 150px;
+            padding: 6px;
+            display: none;
+            z-index: 10;
+        }
+        .lang-menu.open { display: block; }
+        .lang-menu a {
+            display: block;
+            padding: 8px 12px;
+            border-radius: 6px;
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .lang-menu a:hover { background: #f5f5f5; }
+        .lang-menu a.active { color: #0E4A45; font-weight: 600; }
+
+        @media (max-width: 480px) {
+            body { padding: 12px; }
+            .container { padding: 20px 16px; }
+            h1 { font-size: 20px; padding-right: 100px; }
+            .lang-switch { top: 22px; right: 12px; }
+            .lang-btn { font-size: 13px; padding: 4px 6px; gap: 6px; }
+            .lang-btn svg { width: 16px; height: 16px; }
+        }
+        .content { display: none; }
+        .content.active { display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="lang-switch">
+            <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+                <span id="langLabel">English</span>
+            </button>
+            <div class="lang-menu" id="langMenu">
+                <a href="?lang=en" data-lang="en">English</a>
+                <a href="?lang=zh-cn" data-lang="zh-cn">简体中文</a>
+                <a href="?lang=zh-hk" data-lang="zh-hk">繁體中文</a>
+                <a href="?lang=ja" data-lang="ja">日本語</a>
+            </div>
+        </div>
+
+        <!-- ENGLISH (default) -->
+        <div class="content" data-lang="en">
+            <h1>Quenchy Privacy Policy</h1>
+            <p class="date">Last updated: December 17, 2026</p>
+
+            <h2>Introduction</h2>
+            <p>Quenchy ("the App") is a water tracking application. This policy explains what information the App handles, how it is stored, and the choices you have when using the App on iPhone and Apple Watch.</p>
+
+            <h2>Information the App Handles</h2>
+
+            <h3>Information you provide</h3>
+            <ul>
+                <li><strong>Drink records</strong>: beverage types, amounts, timestamps, and logging source (iPhone, Apple Watch, widget, or Siri).</li>
+                <li><strong>Settings</strong>: weight and gender (used to calculate a baseline daily goal), unit preferences, selected cup size, and reminder schedule.</li>
+            </ul>
+
+            <h3>Apple Health (optional)</h3>
+            <ul>
+                <li><strong>Read</strong>: dietary water and caffeine (to import records from other apps and avoid duplicates), workouts (exercise minutes for dynamic goal adjustments), and optionally body mass (to suggest a baseline goal).</li>
+                <li><strong>Write</strong>: the water and caffeine you log in the App, Watch app, widgets, or Siri.</li>
+            </ul>
+
+            <div class="highlight">
+                <h3>Information the App does NOT collect</h3>
+                <ul>
+                    <li>The App does not collect your name, email, phone number, or any account credentials (there is no account system).</li>
+                    <li>The App does not collect your location.</li>
+                    <li>The App does not use advertising SDKs, analytics SDKs, or cross-app tracking.</li>
+                    <li>The App does not sell your data or transmit your hydration or health records to any external server.</li>
+                </ul>
+            </div>
+
+            <h2>Data Storage &amp; Sync</h2>
+
+            <h3>Local storage</h3>
+            <p>Your drink records, goals, and settings are stored locally on your device using Apple SwiftData. An App Group container lets the Quenchy app, widgets, and complications share this data on the same device.</p>
+
+            <h3>iCloud sync (optional)</h3>
+            <p>If you are signed in to iCloud, drink records, goals, and settings sync across your devices via Apple CloudKit. Data is stored in the App's private CloudKit container in your personal iCloud account; only your Apple account can access this private container.</p>
+
+            <h3>Apple Watch sync</h3>
+            <p>The App uses Apple WatchConnectivity to transfer logs and progress directly between your paired iPhone and Apple Watch over Bluetooth or Wi-Fi.</p>
+
+            <h3>Notifications</h3>
+            <p>Hydration reminders and weekly summaries are scheduled and delivered entirely on your device. No notification content is sent to a server.</p>
+
+            <h2>Data Sharing</h2>
+            <p>The App does not share your data with third parties, except:</p>
+            <ul>
+                <li>When you actively export or share your JSON backup using the system share sheet.</li>
+                <li>Apple system services you enable (Apple Health, iCloud/CloudKit, WatchConnectivity), which are governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+                <li>When required by law.</li>
+            </ul>
+
+            <h2>Data Security</h2>
+            <ul>
+                <li>Local data is protected by iOS and watchOS system-level encryption.</li>
+                <li>Cloud sync data is stored in your private iCloud container protected by Apple iCloud security.</li>
+                <li>The App does not use a backend server to receive your personal data.</li>
+            </ul>
+
+            <h2>Your Rights</h2>
+            <ul>
+                <li><strong>Access &amp; deletion</strong>: view or delete individual drink entries at any time in the App.</li>
+                <li><strong>Export</strong>: export all records, goals, and profile settings as JSON from Settings → Export JSON.</li>
+                <li><strong>Reset</strong>: Settings → Reset all app data removes local records, goals, and preferences (records already saved in Apple Health are not deleted).</li>
+                <li><strong>Permissions</strong>: revoke Health access at any time in iOS Settings → Privacy &amp; Security → Health or in the Apple Health app.</li>
+            </ul>
+
+            <h2>Children's Privacy</h2>
+            <p>The App does not knowingly collect personal information from children. Because all data stays on your device and in your personal iCloud account, no personal information is transmitted to any external server.</p>
+
+            <h2>Changes to This Policy</h2>
+            <p>If this policy is updated, the new version will be posted at this URL with a revised date.</p>
+
+            <h2>Contact Us</h2>
+            <p>If you have any questions about this policy, please contact: <a href="mailto:stevenjonathan776@hotmail.com">stevenjonathan776@hotmail.com</a></p>
+
+            <div class="footer">
+                <p>Quenchy</p>
+                <p>© 2026 Quenchy. All rights reserved.</p>
+            </div>
+        </div>
+
+        <!-- 简体中文 -->
+        <div class="content" data-lang="zh-cn">
+            <h1>Quenchy 隐私政策</h1>
+            <p class="date">最后更新日期：2026年12月17日</p>
+
+            <h2>引言</h2>
+            <p>Quenchy（"本应用"）是一款饮水记录应用。本政策说明本应用在 iPhone 和 Apple Watch 上如何处理您的信息、如何存储，以及您拥有的选择权。</p>
+
+            <h2>本应用处理的信息</h2>
+
+            <h3>您主动提供的信息</h3>
+            <ul>
+                <li><strong>饮水记录</strong>：饮品类型、容量、时间戳及记录来源（iPhone、Apple Watch、小组件或 Siri）。</li>
+                <li><strong>设置</strong>：体重与性别（用于计算基础饮水目标）、单位偏好、默认杯量及提醒时间设置。</li>
+            </ul>
+
+            <h3>Apple 健康（可选）</h3>
+            <ul>
+                <li><strong>读取</strong>：膳食饮水与咖啡因（用于导入其他应用的记录并避免重复）、体能训练（运动时长用于动态目标加成），以及可选的体重（用于建议基础目标）。</li>
+                <li><strong>写入</strong>：您在 App、手表、小组件或 Siri 中记录的饮水量和咖啡因。</li>
+            </ul>
+
+            <div class="highlight">
+                <h3>本应用不收集的信息</h3>
+                <ul>
+                    <li>不收集您的姓名、邮箱、手机号或账号凭证（本应用没有账号系统）。</li>
+                    <li>不收集您的位置信息。</li>
+                    <li>不使用广告 SDK、统计分析 SDK 或跨应用追踪技术。</li>
+                    <li>不出售您的数据，也不会将您的饮水或健康记录传输到任何外部服务器。</li>
+                </ul>
+            </div>
+
+            <h2>数据存储与同步</h2>
+
+            <h3>本地存储</h3>
+            <p>您的饮水记录、目标和设置默认使用 Apple SwiftData 存储在设备本地。App Group 共享容器用于让本应用、小组件和表盘组件在同一设备上共享数据。</p>
+
+            <h3>iCloud 同步（可选）</h3>
+            <p>如果您已登录 iCloud，饮水记录、目标和设置会通过 Apple CloudKit 在您的设备间同步。数据存储在您个人 iCloud 账户下本应用的私有容器中，仅您的 Apple 账户可访问。</p>
+
+            <h3>Apple Watch 同步</h3>
+            <p>本应用使用 Apple WatchConnectivity，通过蓝牙或 Wi-Fi 在您配对的 iPhone 与 Apple Watch 之间直接传输记录和进度。</p>
+
+            <h3>通知</h3>
+            <p>喝水提醒和每周总结完全在您的设备本地调度和发送，通知内容不会发送到任何服务器。</p>
+
+            <h2>数据分享</h2>
+            <p>本应用不会与第三方分享您的数据，以下情况除外：</p>
+            <ul>
+                <li>您主动通过系统分享面板导出或分享 JSON 备份时。</li>
+                <li>您选择开启的 Apple 系统服务（Apple 健康、iCloud/CloudKit、WatchConnectivity），受 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>约束。</li>
+                <li>法律法规要求时。</li>
+            </ul>
+
+            <h2>数据安全</h2>
+            <ul>
+                <li>本地数据受 iOS 和 watchOS 系统级加密保护。</li>
+                <li>云同步数据存储在您的 iCloud 私有容器中，受 Apple iCloud 安全机制保护。</li>
+                <li>本应用不使用接收个人数据的后端服务器。</li>
+            </ul>
+
+            <h2>您的权利</h2>
+            <ul>
+                <li><strong>查看与删除</strong>：可随时在 App 中查看或删除单条饮水记录。</li>
+                <li><strong>导出</strong>：在「设置 → Export JSON」中将所有记录、目标和设置导出为 JSON 文件。</li>
+                <li><strong>重置</strong>：「设置 → Reset all app data」会删除本地记录、目标和偏好设置（已存入 Apple 健康的记录不会被删除）。</li>
+                <li><strong>权限管理</strong>：可随时在 iOS「设置 → 隐私与安全性 → 健康」或 Apple「健康」App 中撤销健康权限。</li>
+            </ul>
+
+            <h2>儿童隐私</h2>
+            <p>本应用不会刻意收集儿童的个人信息。由于所有数据仅保存在您的设备和个人 iCloud 账户中，不会向任何外部服务器传输个人信息。</p>
+
+            <h2>隐私政策的变更</h2>
+            <p>如本政策更新，新版本将发布在本页面并注明更新日期。</p>
+
+            <h2>联系我们</h2>
+            <p>如果您对本隐私政策有任何疑问，请联系：<a href="mailto:stevenjonathan776@hotmail.com">stevenjonathan776@hotmail.com</a></p>
+
+            <div class="footer">
+                <p>Quenchy</p>
+                <p>© 2026 Quenchy. All rights reserved.</p>
+            </div>
+        </div>
+
+        <!-- 繁體中文 -->
+        <div class="content" data-lang="zh-hk">
+            <h1>Quenchy 隱私權政策</h1>
+            <p class="date">最後更新日期：2026年12月17日</p>
+
+            <h2>簡介</h2>
+            <p>Quenchy（「本應用程式」）是一款飲水記錄應用程式。本政策說明本應用程式在 iPhone 與 Apple Watch 上如何處理您的資訊、如何儲存，以及您擁有的選擇權。</p>
+
+            <h2>本應用程式處理的資訊</h2>
+
+            <h3>您主動提供的資訊</h3>
+            <ul>
+                <li><strong>飲水記錄</strong>：飲品類型、容量、時間戳記及記錄來源（iPhone、Apple Watch、小工具或 Siri）。</li>
+                <li><strong>設定</strong>：體重與性別（用於計算基礎飲水目標）、單位偏好、預設杯量及提醒時間設定。</li>
+            </ul>
+
+            <h3>Apple 健康（選擇性）</h3>
+            <ul>
+                <li><strong>讀取</strong>：膳食飲水與咖啡因（用於匯入其他應用程式的記錄並避免重複）、體能訓練（運動時長用於動態目標加成），以及選擇性的體重（用於建議基礎目標）。</li>
+                <li><strong>寫入</strong>：您在 App、手錶、小工具或 Siri 中記錄的飲水量與咖啡因。</li>
+            </ul>
+
+            <div class="highlight">
+                <h3>本應用程式不收集的資訊</h3>
+                <ul>
+                    <li>不收集您的姓名、電子郵件、電話號碼或帳號憑證（本應用程式沒有帳號系統）。</li>
+                    <li>不收集您的位置資訊。</li>
+                    <li>不使用廣告 SDK、分析 SDK 或跨應用程式追蹤技術。</li>
+                    <li>不出售您的資料，也不會將您的飲水或健康記錄傳輸至任何外部伺服器。</li>
+                </ul>
+            </div>
+
+            <h2>資料儲存與同步</h2>
+
+            <h3>本機儲存</h3>
+            <p>您的飲水記錄、目標與設定預設使用 Apple SwiftData 儲存在裝置本機。App Group 共享容器用於讓本應用程式、小工具與錶面複雜功能在同一裝置上共享資料。</p>
+
+            <h3>iCloud 同步（選擇性）</h3>
+            <p>若您已登入 iCloud，飲水記錄、目標與設定會透過 Apple CloudKit 在您的裝置之間同步。資料儲存在您個人 iCloud 帳戶下本應用程式的私有容器中，僅您的 Apple 帳戶可存取。</p>
+
+            <h3>Apple Watch 同步</h3>
+            <p>本應用程式使用 Apple WatchConnectivity，透過藍牙或 Wi-Fi 在您配對的 iPhone 與 Apple Watch 之間直接傳輸記錄與進度。</p>
+
+            <h3>通知</h3>
+            <p>喝水提醒與每週總結完全在您的裝置本機調度與發送，通知內容不會傳送至任何伺服器。</p>
+
+            <h2>資料分享</h2>
+            <p>本應用程式不會與第三方分享您的資料，以下情況除外：</p>
+            <ul>
+                <li>您主動透過系統分享面板匯出或分享 JSON 備份時。</li>
+                <li>您選擇開啟的 Apple 系統服務（Apple 健康、iCloud/CloudKit、WatchConnectivity），受 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>約束。</li>
+                <li>法律要求時。</li>
+            </ul>
+
+            <h2>資料安全</h2>
+            <ul>
+                <li>本機資料受 iOS 與 watchOS 系統層級加密保護。</li>
+                <li>雲端同步資料儲存在您的 iCloud 私有容器中，受 Apple iCloud 安全機制保護。</li>
+                <li>本應用程式不使用接收個人資料的後端伺服器。</li>
+            </ul>
+
+            <h2>您的權利</h2>
+            <ul>
+                <li><strong>檢視與刪除</strong>：可隨時在 App 中檢視或刪除單筆飲水記錄。</li>
+                <li><strong>匯出</strong>：在「設定 → Export JSON」中將所有記錄、目標與設定匯出為 JSON 檔案。</li>
+                <li><strong>重設</strong>：「設定 → Reset all app data」會刪除本機記錄、目標與偏好設定（已存入 Apple 健康的記錄不會被刪除）。</li>
+                <li><strong>權限管理</strong>：可隨時在 iOS「設定 → 隱私權與安全性 → 健康」或 Apple「健康」App 中撤銷健康權限。</li>
+            </ul>
+
+            <h2>兒童隱私權</h2>
+            <p>本應用程式不會刻意收集兒童的個人資訊。由於所有資料僅儲存在您的裝置與個人 iCloud 帳戶中，不會向任何外部伺服器傳輸個人資訊。</p>
+
+            <h2>政策變更</h2>
+            <p>如本政策更新，新版本將發布於本頁面並註明更新日期。</p>
+
+            <h2>聯絡我們</h2>
+            <p>若您對本政策有任何疑問，請聯絡：<a href="mailto:stevenjonathan776@hotmail.com">stevenjonathan776@hotmail.com</a></p>
+
+            <div class="footer">
+                <p>Quenchy</p>
+                <p>© 2026 Quenchy. All rights reserved.</p>
+            </div>
+        </div>
+
+        <!-- 日本語 -->
+        <div class="content" data-lang="ja">
+            <h1>Quenchy プライバシーポリシー</h1>
+            <p class="date">最終更新日：2026年12月17日</p>
+
+            <h2>はじめに</h2>
+            <p>Quenchy（「本アプリ」）は、水分摂取記録アプリです。本ポリシーでは、iPhone と Apple Watch での情報の取り扱い、保存方法、およびユーザーの選択肢について説明します。</p>
+
+            <h2>取り扱う情報</h2>
+
+            <h3>ユーザーが入力する情報</h3>
+            <ul>
+                <li><strong>飲水記録</strong>：飲み物の種類、量、日時、記録元（iPhone、Apple Watch、ウィジェット、Siri）。</li>
+                <li><strong>設定</strong>：体重と性別（基礎目標の計算に使用）、単位設定、カップ容量、リマインダーの時間設定。</li>
+            </ul>
+
+            <h3>Apple ヘルスケア（オプション）</h3>
+            <ul>
+                <li><strong>読み取り</strong>：水分・カフェイン摂取量（他アプリの記録のインポートと重複防止）、ワークアウト（運動時間による動的目標の調整）、および任意の体重（基礎目標の提案）。</li>
+                <li><strong>書き込み</strong>：アプリ、Watch、ウィジェット、Siri で記録した水分量とカフェイン量。</li>
+            </ul>
+
+            <div class="highlight">
+                <h3>収集しない情報</h3>
+                <ul>
+                    <li>氏名、メールアドレス、電話番号、アカウント情報は収集しません（アカウントシステムはありません）。</li>
+                    <li>位置情報は収集しません。</li>
+                    <li>広告 SDK、分析 SDK、クロスアプリトラッキングは使用しません。</li>
+                    <li>データを販売することはなく、飲水記録やヘルスケアデータを外部サーバーに送信することもありません。</li>
+                </ul>
+            </div>
+
+            <h2>データの保存と同期</h2>
+
+            <h3>ローカル保存</h3>
+            <p>飲水記録、目標、設定は Apple SwiftData を使用してデバイス内に保存されます。App Group コンテナにより、アプリ、ウィジェット、コンプリケーション間で同じデバイス上のデータを共有します。</p>
+
+            <h3>iCloud 同期（オプション）</h3>
+            <p>iCloud にサインインしている場合、Apple CloudKit を通じてデータがデバイス間で同期されます。データはユーザーの iCloud アカウント内の本アプリ専用プライベートコンテナに保存され、ご利用の Apple アカウントのみがアクセスできます。</p>
+
+            <h3>Apple Watch 同期</h3>
+            <p>Apple WatchConnectivity を使用し、Bluetooth または Wi-Fi 経由でペアリングされた iPhone と Apple Watch の間で記録と進捗を直接転送します。</p>
+
+            <h3>通知</h3>
+            <p>水分補給リマインダーと週次サマリーはすべてデバイス上でスケジュールされ配信されます。通知内容がサーバーに送信されることはありません。</p>
+
+            <h2>データの共有</h2>
+            <p>以下の場合を除き、第三者とデータを共有することはありません。</p>
+            <ul>
+                <li>ユーザーがシステムの共有シートから JSON バックアップをエクスポート・共有した場合。</li>
+                <li>ユーザーが有効にした Apple システムサービス（Apple ヘルスケア、iCloud/CloudKit、WatchConnectivity）を利用する場合（<a href="https://www.apple.com/legal/privacy/">Apple のプライバシーポリシー</a>が適用されます）。</li>
+                <li>法律で義務付けられた場合。</li>
+            </ul>
+
+            <h2>データのセキュリティ</h2>
+            <ul>
+                <li>ローカルデータは iOS および watchOS のシステムレベルの暗号化で保護されます。</li>
+                <li>クラウド同期データは iCloud のプライベートコンテナに保存され、Apple iCloud のセキュリティで保護されます。</li>
+                <li>個人データを受け取るバックエンドサーバーは運用していません。</li>
+            </ul>
+
+            <h2>ユーザーの権利</h2>
+            <ul>
+                <li><strong>閲覧と削除</strong>：アプリ内でいつでも個別の飲水記録を閲覧・削除できます。</li>
+                <li><strong>エクスポート</strong>：「設定 → Export JSON」からすべての記録、目標、設定を JSON 形式で書き出せます。</li>
+                <li><strong>リセット</strong>：「設定 → Reset all app data」でローカルの記録、目標、設定を削除します（Apple ヘルスケアに保存済みの記録は削除されません）。</li>
+                <li><strong>権限管理</strong>：iOS「設定 → プライバシーとセキュリティ → ヘルスケア」または「ヘルスケア」アプリからいつでも許可を取り消せます。</li>
+            </ul>
+
+            <h2>児童のプライバシー</h2>
+            <p>本アプリは児童から意図的に個人情報を収集しません。すべてのデータはデバイスと個人の iCloud アカウント内にのみ保存されるため、外部サーバーに個人情報が送信されることはありません。</p>
+
+            <h2>ポリシーの変更</h2>
+            <p>本ポリシーを更新する場合は、改訂日を明記して本ページに掲載します。</p>
+
+            <h2>お問い合わせ</h2>
+            <p>本ポリシーに関するご質問は、<a href="mailto:stevenjonathan776@hotmail.com">stevenjonathan776@hotmail.com</a> までご連絡ください。</p>
+
+            <div class="footer">
+                <p>Quenchy</p>
+                <p>© 2026 Quenchy. All rights reserved.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        (function() {
+            var LANG_LABELS = {
+                'en': 'English',
+                'zh-cn': '简体中文',
+                'zh-hk': '繁體中文',
+                'ja': '日本語'
+            };
+            function getLang() {
+                var params = new URLSearchParams(location.search);
+                var p = params.get('lang');
+                if (p && ['en','zh-cn','zh-hk','ja'].indexOf(p) !== -1) return p;
+                return 'en';
+            }
+            function show(lang) {
+                document.querySelectorAll('.content').forEach(function(el) {
+                    el.classList.toggle('active', el.dataset.lang === lang);
+                });
+                document.querySelectorAll('#langMenu a').forEach(function(a) {
+                    a.classList.toggle('active', a.dataset.lang === lang);
+                });
+                document.getElementById('langLabel').textContent = LANG_LABELS[lang];
+                document.documentElement.lang = lang;
+                var h1 = document.querySelector('.content[data-lang="' + lang + '"] h1');
+                if (h1) document.title = h1.textContent;
+            }
+            var btn = document.getElementById('langBtn');
+            var menu = document.getElementById('langMenu');
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                menu.classList.toggle('open');
+                btn.setAttribute('aria-expanded', menu.classList.contains('open'));
+            });
+            document.addEventListener('click', function() {
+                menu.classList.remove('open');
+                btn.setAttribute('aria-expanded', 'false');
+            });
+            show(getLang());
+        })();
+    </script>
+</body>
+</html>
